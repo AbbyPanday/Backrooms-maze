@@ -1,0 +1,6 @@
+{
+  "name": "Backrooms 3D Maze",
+  "description": "An immersive retro-styled 3D first-person Backrooms exploration game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
